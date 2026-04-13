@@ -1,0 +1,54 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/verilog/i2c_master/simulation/modelsim
+vi2c_master
+Z1 !s110 1776069273
+!i10b 1
+!s100 TdUYZnNJSSk@g?9[@SI:>0
+I`Yd@?XSTHXn1E_z=bXV=g1
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1776069267
+8i2c_master.vo
+Fi2c_master.vo
+L0 31
+Z3 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z4 !s108 1776069273.000000
+!s107 i2c_master.vo|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+.|i2c_master.vo|
+!i113 1
+Z5 o-vlog01compat -work work
+!s92 -vlog01compat -work work +incdir+.
+Z6 tCvgOpt 0
+vtestbench
+R1
+!i10b 1
+!s100 ?E6LC0K>R2Q6FS5Hz_h;50
+I3H]md:3GblNR6MQY7d=fi3
+R2
+R0
+w1776068962
+8C:/verilog/i2c_master/testbench.v
+FC:/verilog/i2c_master/testbench.v
+L0 8
+R3
+r1
+!s85 0
+31
+R4
+!s107 C:/verilog/i2c_master/testbench.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/verilog/i2c_master|C:/verilog/i2c_master/testbench.v|
+!i113 1
+R5
+!s92 -vlog01compat -work work +incdir+C:/verilog/i2c_master
+R6

@@ -1,0 +1,54 @@
+# Reading C:/intelFPGA_lite/18.1/modelsim_ase/tcl/vsim/pref.tcl
+# do i2c_master_run_msim_gate_verilog.do
+# if {[file exists gate_work]} {
+# 	vdel -lib gate_work -all
+# }
+# vlib gate_work
+# vmap work gate_work
+# Model Technology ModelSim - Intel FPGA Edition vmap 10.5b Lib Mapping Utility 2016.10 Oct  5 2016
+# vmap work gate_work 
+# Copying C:/intelFPGA_lite/18.1/modelsim_ase/win32aloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# 
+# vlog -vlog01compat -work work +incdir+. {i2c_master.vo}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:34:33 on Apr 13,2026
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+." i2c_master.vo 
+# -- Compiling module i2c_master
+# 
+# Top level modules:
+# 	i2c_master
+# End time: 16:34:33 on Apr 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog -vlog01compat -work work +incdir+C:/verilog/i2c_master {C:/verilog/i2c_master/testbench.v}
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:34:33 on Apr 13,2026
+# vlog -reportprogress 300 -vlog01compat -work work "+incdir+C:/verilog/i2c_master" C:/verilog/i2c_master/testbench.v 
+# -- Compiling module testbench
+# 
+# Top level modules:
+# 	testbench
+# End time: 16:34:33 on Apr 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps +transport_int_delays +transport_path_delays -L altera_ver -L altera_lnsim_ver -L cyclonev_ver -L lpm_ver -L sgate_ver -L cyclonev_hssi_ver -L altera_mf_ver -L cyclonev_pcie_hip_ver -L gate_work -L work -voptargs="+acc"  testbench
+# vsim -t 1ps "+transport_int_delays" "+transport_path_delays" -L altera_ver -L altera_lnsim_ver -L cyclonev_ver -L lpm_ver -L sgate_ver -L cyclonev_hssi_ver -L altera_mf_ver -L cyclonev_pcie_hip_ver -L gate_work -L work -voptargs=""+acc"" testbench 
+# Start time: 16:34:33 on Apr 13,2026
+# Loading work.testbench
+# Loading work.i2c_master
+# Loading cyclonev_ver.cyclonev_io_obuf
+# Loading cyclonev_ver.cyclonev_io_ibuf
+# Loading cyclonev_ver.cyclonev_clkena
+# Loading cyclonev_ver.cyclonev_lcell_comb
+# Loading altera_ver.dffeas
+# ** Error (suppressible): (vsim-3584) C:/verilog/i2c_master/testbench.v(33): Module parameter 'CLK_FREQ' not found for override.
+#    Time: 0 ps  Iteration: 0  Instance: /testbench File: C:/verilog/i2c_master/testbench.v
+# ** Error (suppressible): (vsim-3584) C:/verilog/i2c_master/testbench.v(33): Module parameter 'I2C_FREQ' not found for override.
+#    Time: 0 ps  Iteration: 0  Instance: /testbench File: C:/verilog/i2c_master/testbench.v
+# Error loading design
+# Error: Error loading design
+#        Pausing macro execution
+# MACRO ./i2c_master_run_msim_gate_verilog.do PAUSED at line 12
+# End time: 16:35:14 on Apr 13,2026, Elapsed time: 0:00:41
+# Errors: 2, Warnings: 0

@@ -1,0 +1,19 @@
+# Quartus 自動產生資料夾（不要上傳）
+db/
+incremental_db/
+output_files/
+
+# Quartus workspace（個人設定）
+*.qws
+
+# dump / log 檔
+*.txt
+*.rpt
+
+# bitstream 檔（編譯結果）
+*.sof
+*.pof
+
+# 其他可能產生的暫存檔
+*.bak
+*.tmp
